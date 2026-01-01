@@ -1,55 +1,65 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT:
+Version change: N/A (initial creation) → 1.0.0
+Modified principles: N/A
+Added sections: All sections (initial creation)
+Removed sections: N/A
+Templates requiring updates: ✅ all updated
+Follow-up TODOs: None
+-->
+# Todo In-Memory Python Console App Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Agentic Development (NON-NEGOTIABLE)
+All code must be generated exclusively by Claude Code AI agents; User-written implementation code is strictly prohibited; The user may only review outputs, provide feedback, and approve or reject iterations; Any solution including manually authored code is invalid.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Specification-Driven Development
+The project must strictly follow the Agentic Dev Stack workflow in exact order: Specification Writing → Plan Generation → Task Decomposition → Implementation via Claude Code; No phase may begin before the previous phase is completed and reviewable; Each phase must produce concrete, inspectable artifacts.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. In-Memory Data Storage (NON-NEGOTIABLE)
+All task data must be stored in memory only; The use of files, databases, caching layers, or external storage of any kind is strictly forbidden; Application state must reset on every program restart; Persistence is explicitly out of scope for this phase.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Console Application Interface
+The application must provide a command-line interface for user interaction; All core features must be accessible through console commands; User input and output should follow standard CLI patterns with clear prompts and feedback.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Complete Feature Implementation (NON-NEGOTIABLE)
+The Todo application must implement all five core features: Add a task, Delete a task, Update a task, View all tasks, Mark a task as complete; Each feature must be explicitly defined in the specification and traceable from spec → plan → task → code; Partial implementation is not acceptable.
 
-### [PRINCIPLE_6_NAME]
+### VI. Clean Code Architecture
+Implementation must follow clean, readable, and modular Python code practices; Clear separation of concerns with functions and modules having single, well-defined responsibilities; Meaningful naming conventions; No dead code or unused abstractions; Must follow proper Python project structure, not a single-file script.
 
+## Technology Constraints
 
-[PRINCIPLE__DESCRIPTION]
+The project must only use:
+- Python 3.13 or higher
+- UV for environment and dependency management
+- Claude Code for all implementation
+- Spec-Kit Plus for specifications and governance
+- The introduction of alternative tools, languages, or frameworks is not permitted.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Engineering Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+The implementation must adhere to the following standards:
+- Clean, readable, and modular Python code
+- Clear separation of concerns
+- Functions and modules with single, well-defined responsibilities
+- Meaningful naming conventions
+- No dead code or unused abstractions
+- The project must follow a proper Python project structure, not a single-file script
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Deliverables and Repository Structure
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+The final GitHub repository must contain all of the following:
+- A Constitution file (this document)
+- A specs/ directory containing: Versioned specification history, Iteration records
+- A /src directory containing all Python source code
+- A README.md with: Project overview, Setup instructions, Execution instructions
+- A CLAUDE.md file describing: How Claude Code is used, Agent responsibilities, Expected workflows
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is the highest authority governing the project; Every phase must be reviewable and auditable; Any deviation from this constitution invalidates the phase output; Compliance is evaluated continuously, not only at completion; The constitution may not be modified retroactively once Phase I has begun; Any changes must be explicit, versioned, and approved before implementation continues.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-01 | **Last Amended**: 2026-01-01
+
+

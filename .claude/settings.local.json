@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python src/main.py add \"First task\")",
+      "Bash(python src/main.py add \"Second task\")"
+    ]
+  }
+}
